@@ -2,8 +2,8 @@
 #EXTVLCOPT:network-caching=1000
 #EXTVLCOPT:live-cache=1000
 #EXTVLCOPT:ttl=5
-#PLAYLIST:HK & TW IPTV 2026-12-31
-# Total: 152 channels, 10 categories, min speed: 30 KB/s
+#PLAYLIST:HK & TW IPTV 2027-01-01
+# Total: 153 channels, 10 categories, min speed: 30 KB/s
 
 #EXTGRP:📡 卫视频道 (10)
 # speed: N/A
@@ -241,7 +241,7 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="TVB J2" tvg-logo="https://epg.112114.xyz/logo/J2.png" group-title="📺 TVB",TVB J2
-https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+http://iptv12k.com:35461/live/test167/12345/1006.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="TVBPearl" tvg-logo="https://epg.112114.xyz/logo/明珠台.png" group-title="📺 TVB",TVBPearl
 http://cdn5.163189.xyz/163189/mztvtt
@@ -250,7 +250,7 @@ http://cdn5.163189.xyz/163189/mztvtt
 https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="TVBS 亚洲台" tvg-logo="https://epg.112114.xyz/logo/TVBS.png" group-title="📺 TVB",TVBS 亚洲台
-http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="tvbs闽南" group-title="📺 TVB",tvbs闽南
 http://aktv.top/AKTV/live/aktv/tvbs/AKTV.m3u8
@@ -403,16 +403,16 @@ https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="中视经典" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E7%BB%8F%E5%85%B8.png" group-title="🇹🇼 台湾",中视经典
-http://167.88.62.43:64008/0.ts
+https://tv.iill.top/litv/4gtv-4gtv080
 # speed: N/A
 #EXTINF:-1 tvg-name="中视菁采台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%AD%E8%A7%86%E8%8F%81%E9%87%87%E5%8F%B0.png" group-title="🇹🇼 台湾",中视菁采台
-http://167.88.62.43:64009/0.ts
+https://tv.iill.top/litv/4gtv-4gtv064
 # speed: N/A
 #EXTINF:-1 tvg-name="民视旅游台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E6%97%85%E6%B8%B8%E5%8F%B0.png" group-title="🇹🇼 台湾",民视旅游台
 https://tv.iill.top/litv/litv-ftv07
 # speed: N/A
 #EXTINF:-1 tvg-name="公视" tvg-logo="https://epg.112114.xyz/logo/公视.png" group-title="🇹🇼 台湾",公视
-http://iptv12k.com:35461/live/8032022060101/452381/1289.m3u8
+https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="公视戏剧" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E5%85%AC%E8%A7%86%E6%88%8F%E5%89%A7.png" group-title="🇹🇼 台湾",公视戏剧
 https://tv.iill.top/litv/4gtv-4gtv042
@@ -444,7 +444,7 @@ https://t.freetv.fun/live/min-shi-tai-wan.ts
 #EXTINF:-1 tvg-name="民视臺灣臺" tvg-logo="https://epg.pw/media/images/channel/2022/11/26/large/20221126220034637848_50.jpg" group-title="🇹🇼 台湾",民视臺灣臺
 https://t.freetv.fun/live/min-shi-tai-wan-1.m3u8
 
-#EXTGRP:🇲🇴 澳门 (10)
+#EXTGRP:🇲🇴 澳门 (11)
 # speed: N/A
 #EXTINF:-1 tvg-name="澳门澳视" tvg-logo="https://ghproxy.zhi35.com/https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/Aoshi1.png" group-title="🇲🇴 澳门",澳门澳视
 https://iptv.hiper25.com/TDM/video.m3u8
@@ -463,6 +463,9 @@ http://cdn6.163189.xyz/163189/amty
 # speed: N/A
 #EXTINF:-1 tvg-name="澳门综艺" tvg-logo="https://live.fanmingming.cn/tv/澳门综艺.png" group-title="🇲🇴 澳门",澳门综艺
 http://cdn6.163189.xyz/163189/amzy
+# speed: N/A
+#EXTINF:-1 tvg-name="澳广视as2" tvg-logo="https://i.imgur.com/zIYrbeX.png" group-title="🇲🇴 澳门",澳广视as2
+http://45.130.161.15:8000/play/a00l/index.m3u8
 # speed: N/A
 #EXTINF:-1 tvg-name="澳广视Entertainment" tvg-logo="https://i.imgur.com/7ml2bfx.png" group-title="🇲🇴 澳门",澳广视Entertainment
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
